@@ -142,10 +142,12 @@
             that compare, <em>samplers</em> that explore), assembled from a YAML input, run with
             the <em>cosmofit</em> command and written as getdist chains. A wide bench of dark-energy models
             (ΛCDM, wCDM, CPL, JBP, BA, PEDE, GEDE, sign-switching Λ, Chaplygin gas, interacting DE)
-            and modified gravity (<span class="tex">f(R)</span>, <span class="tex">f(R,T)</span>,
-            <span class="tex">f(T)</span>, <span class="tex">f(Q)</span>, DGP) fitted down to structure
-            growth; 21 datasets including DESI DR2 and the CMB through CAMB; Metropolis–Hastings,
-            emcee, dynesty, profile and Fisher samplers; and a desktop GUI.
+            plus early dark energy, and modified gravity (<span class="tex">f(R)</span>,
+            <span class="tex">f(R,T)</span>, <span class="tex">f(T)</span>, <span class="tex">f(Q)</span>, DGP)
+            fitted down to structure growth; 21 datasets including DESI DR2 and the CMB through CAMB;
+            Metropolis–Hastings, emcee, dynesty, profile and Fisher samplers; and a desktop GUI that
+            walks through a fit step by step. Since v2.3 the CMB can run through fastcmb, which
+            answers most points in milliseconds instead of seconds.
           </p>
           <ul class="tagrow">
             <li>Python</li><li>MCMC</li><li>Modified gravity</li><li>YAML · CLI</li><li>PyPI</li><li>MIT</li>
@@ -154,6 +156,27 @@
             <a href="https://github.com/salihyesil59/CosmoFit" target="_blank" rel="noopener">Repository ↗</a>
             <a href="https://salihyesil59.github.io/CosmoFit/" target="_blank" rel="noopener">Docs ↗</a>
             <a href="https://pypi.org/project/cosmofit/" target="_blank" rel="noopener">PyPI ↗</a>
+          </footer>
+        </article>
+
+        <article class="card card--project" data-topics="cosmology ml tools" data-repo="fastcmb">
+          <header class="card__head">
+            <h3><a href="https://github.com/salihyesil59/fastcmb" target="_blank" rel="noopener">fastcmb</a></h3>
+            <span class="stars" data-stars hidden></span>
+          </header>
+          <p class="card__desc">
+            An emulator that sits in front of CAMB and learns while the chain runs, with nothing to
+            train in advance. At each point it predicts the CMB spectra together with how wrong that
+            prediction can be; when the error is small enough it answers in about 6 ms, otherwise it
+            runs CAMB and learns the point. A ΛCDM Planck fit that takes 16.5 hours with CAMB alone
+            finishes in about an hour. Works with CosmoFit, cobaya or any Python analysis.
+          </p>
+          <ul class="tagrow">
+            <li>Python</li><li>Emulator</li><li>CMB</li><li>CAMB</li><li>PyPI</li><li>MIT</li>
+          </ul>
+          <footer class="card__links">
+            <a href="https://github.com/salihyesil59/fastcmb" target="_blank" rel="noopener">Repository ↗</a>
+            <a href="https://pypi.org/project/fastcmb/" target="_blank" rel="noopener">PyPI ↗</a>
           </footer>
         </article>
 
